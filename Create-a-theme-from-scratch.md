@@ -23,3 +23,5 @@ Therefore create the part html files into the includes folder and insert these p
 `<html>`
 `{% include "head.html" %}`
 `<body>`
+
+Wasn't that easy?
