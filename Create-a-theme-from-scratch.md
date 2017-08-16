@@ -1,4 +1,4 @@
-# Lets create a new **theme** from scratch.
+# Lets create a new theme from scratch
 
 Create a new directory with the desired name in ~/FlatSiteBuilder/themes/.
 Inside of this newly created directory create the other necessary directory as follows.
