@@ -36,7 +36,7 @@ Here is a sample to implement the navigation part.
 
 ## Varibales
 There are some vaiables you can use in the theme.  
-- `site.menus` An array of menus. To be used with page.menu in the navigation part.
+- `site.menus` An array of menus. To be used with `page.menu` in the navigation part.
 - `site.pages` An array of pages.
 - `site.posts` An array of posts.
 - `site.title` The title of the site.
@@ -50,7 +50,7 @@ There are some vaiables you can use in the theme.
 - `page.excerpt` The short text for a post.
 - `page.layout` The layout of the page.
 - `page.logo` The path of the logo for this page. So each page may have an own logo.
-- `page.menu` The name of the menu for this page. To be used with site.menus[page.menu] in the navigation part.
+- `page.menu` The name of the menu for this page. To be used with `site.menus[page.menu]` in the navigation part.
 - `page.title` The title for the page.
 - `page.url` The webaddress for the page.
 
