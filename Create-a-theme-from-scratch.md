@@ -68,6 +68,5 @@ There are some vaiables you can use in the theme.
 - `page.logo` The path of the logo for this page. So each page may have an own logo.
 - `page.menu` The name of the menu for this page. To be used with `site.menus[page.menu]` in the navigation part.
 - `page.title` The title for the page.
-- `page.url` The webaddress for the page.
+- `page.url` The web address for the page.
 
-Wasn't that easy?
