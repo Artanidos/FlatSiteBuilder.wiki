@@ -40,6 +40,11 @@ Here is a sample to implement the navigation part.
 `<li><a class="scrollTo" href="{{ item.url }}">{{ item.title }}</a></li>`  
 `{% endfor %}`  
 `</ul>`  
+Where menu in the Site.xml looks like this:  
+`<Menu name="index">`  
+  `<Item url="#wrapper" title="Home"/>`  
+  `<Item url="#topic" title="Topic"/>`  
+  `...`  
 
 ## Varibales
 There are some vaiables you can use in the theme.  
