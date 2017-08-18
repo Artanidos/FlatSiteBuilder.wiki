@@ -37,21 +37,21 @@ Here is a sample to implement the navigation part.
 ## Varibales
 There are some variables you can use in the theme.  
 - `site.menus` an array of menus
-- site.pages an array of pages
-- site.posts an array of posts
-- site.title the title of the site
-- site.description a description for the site
-- site.theme the theme for the site
-- site.theme_accent a themes accent color
-- site.copyright the copyright message
+- `site.pages` an array of pages
+- `site.posts` an array of posts
+- `site.title` the title of the site
+- `site.description` a description for the site
+- `site.theme` the theme for the site
+- `site.theme_accent` a themes accent color
+- `site.copyright` the copyright message
 
-- page.author the author of the page
-- page.date the date the page was created
-- page.excerpt the short text for a post
-- page.layout the layout of the page
-- page.logo the path of the logo for this page
-- page.menu the name of the menu for this page
-- page.title the title for the page
-- page.url the webaddress for the page 
+- `page.author` the author of the page
+- `page.date` the date the page was created
+- `page.excerpt` the short text for a post
+- `page.layout` the layout of the page
+- `page.logo` the path of the logo for this page
+- `page.menu` the name of the menu for this page
+- `page.title` the title for the page
+- `page.url` the webaddress for the page 
 
 Wasn't that easy?
