@@ -22,4 +22,13 @@ Therefore create the part html files into the includes folder and insert these p
 `{% include "head.html" %}`
 `<body>`
 
+## Navigation
+Each page can be associated with a specific menu.
+Here is a sample to implement the navigation part.
+`<ul class="nav nav-pills nav-main scroll-menu" id="topMain">`
+`{% for item in site.menus[page.menu] %}`
+`<li {% if item.url == page.url %}class="active"{% endif %}><a href="{{ item.url }}">{{ item.title }}</a></li>`
+`{% endfor %}`
+`</ul>`
+
 Wasn't that easy?
