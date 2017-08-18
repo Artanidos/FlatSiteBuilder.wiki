@@ -35,11 +35,11 @@ Here is a sample to implement the navigation part.
 `</ul>`  
 
 ## Navigation for single page web sites
-`<ul class="nav nav-pills nav-main scroll-menu" id="topMain">  `
-`{% for item in site.menus[page.menu] %}  `
-`<li><a class="scrollTo" href="{{ item.url }}">{{ item.title }}</a></li>  `
-`{% endfor %}  `
-`</ul>`
+`<ul class="nav nav-pills nav-main scroll-menu" id="topMain">`  
+`{% for item in site.menus[page.menu] %}`  
+`<li><a class="scrollTo" href="{{ item.url }}">{{ item.title }}</a></li>`  
+`{% endfor %}`  
+`</ul>`  
 
 ## Varibales
 There are some vaiables you can use in the theme.  
