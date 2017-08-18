@@ -35,23 +35,23 @@ Here is a sample to implement the navigation part.
 `</ul>`  
 
 ## Varibales
-There are some variables you can use in the theme.  
-- `site.menus` an array of menus
-- `site.pages` an array of pages
-- `site.posts` an array of posts
-- `site.title` the title of the site
-- `site.description` a description for the site
-- `site.theme` the theme for the site
-- `site.theme_accent` a themes accent color
-- `site.copyright` the copyright message
+There are some vaiables you can use in the theme.  
+- `site.menus` An array of menus. To be used with page.menu in the navigation part.
+- `site.pages` An array of pages.
+- `site.posts` An array of posts.
+- `site.title` The title of the site.
+- `site.description` A description for the site.
+- `site.theme` The theme for the site.
+- `site.theme_accent` A themes accent color.
+- `site.copyright` The copyright message.
 
-- `page.author` the author of the page
-- `page.date` the date the page was created
-- `page.excerpt` the short text for a post
-- `page.layout` the layout of the page
-- `page.logo` the path of the logo for this page
-- `page.menu` the name of the menu for this page
-- `page.title` the title for the page
-- `page.url` the webaddress for the page 
+- `page.author` The author of the page.
+- `page.date` The date the page was created.
+- `page.excerpt` The short text for a post.
+- `page.layout` The layout of the page.
+- `page.logo` The path of the logo for this page. So each page may have an own logo.
+- `page.menu` The name of the menu for this page. To be used with site.menus[page.menu] in the navigation part.
+- `page.title` The title for the page.
+- `page.url` The webaddress for the page.
 
 Wasn't that easy?
