@@ -19,7 +19,7 @@ If you want yoo can separate the html into parts.
 Therefore create the part html files into the includes folder and insert these parts into the default.html files as follows.  
 
 `<html>`  
-`{% include "head.html" %}`  
+`{% include head.html %}`  
 `<body>`  
 
 ## Navigation
