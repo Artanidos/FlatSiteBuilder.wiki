@@ -13,7 +13,7 @@ Copy all your needed assets into the specific directories.
 
 Create a file called default.html inside the layouts folder.  
 This file may hold all necessary html for the web side.  
-At the desired place put a `{{ content }}` tag. This will be the place where the content takes place.  
+At the desired place put a `{{ page.content }}` tag. This will be the place where the content takes place.  
 
 ## Parts
 If you want yoo can separate the html into parts.  
