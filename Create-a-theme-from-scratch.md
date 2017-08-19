@@ -4,6 +4,7 @@ Inside of this newly created directory create the other necessary directory as f
   - assets
     - css
     - images
+    - fonts
     - js
   - includes
   - layouts
@@ -59,7 +60,8 @@ There are some vaiables you can use in the theme.
 - `site.description` A description for the site.
 - `site.theme` The theme for the site.
 - `site.theme_accent` A themes accent color.
-- `site.copyright` The copyright message.
+- `site.copyright` The copyright message.  
+- `site.keywords` A list of keywords to be used for SEO.  
 
 - `page.author` The author of the page.
 - `page.date` The date the page was created.
@@ -68,5 +70,6 @@ There are some vaiables you can use in the theme.
 - `page.logo` The path of the logo for this page. So each page may have an own logo.
 - `page.menu` The name of the menu for this page. To be used with `site.menus[page.menu]` in the navigation part.
 - `page.title` The title for the page.
-- `page.url` The web address for the page.
+- `page.url` The web address for the page.  
+- `page.keywords` A list of keywords to be used for SEO. (They will override site.keywords)  
 
