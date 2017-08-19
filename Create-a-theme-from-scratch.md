@@ -52,7 +52,7 @@ And the html looks like this..
 `<div id="topic">`  
 
 ## SEO
-If page keywords are not set then site keywords will be used.
+If page keywords are not set then site keywords will be used.  
 `<meta name="keywords" content="{% if page.keywords == "" %}{{ site.keywords }}{% else %}{{ page.keywords }}{% endif %}" />`  
 
 ## Varibales
