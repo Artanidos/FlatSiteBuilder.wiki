@@ -51,6 +51,10 @@ Where menu in the Site.xml looks like this...
 And the html looks like this..  
 `<div id="topic">`  
 
+## SEO
+If page keywords are not set then site keywords will be used.
+`<meta name="keywords" content="{% if page.keywords == "" %}{{ site.keywords }}{% else %}{{ page.keywords }}{% endif %}" />`  
+
 ## Varibales
 There are some vaiables you can use in the theme.  
 - `site.menus` An array of menus. To be used with `page.menu` in the navigation part.
