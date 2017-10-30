@@ -14,7 +14,7 @@ We are also creating a folder named "includes" where we will store some parts of
 Also the folder "assets" will be created under .../themes/atropos.
 We then copy all files and folders from the assets folder of the theme sources to this assets folder.
 
-Now we open the default.html and look for the following part.
+Now we open the default.html and look for the following part.  
 	<!-- WRAPPER -->
 		<div id="wrapper"> 
 		...
@@ -22,7 +22,7 @@ Now we open the default.html and look for the following part.
 	<!-- /WRAPPER -->
 We delete all the html code in between these tags.
 
-We are changing this part to 
+We are changing this part to  
 	<!-- WRAPPER -->
 	<div id="wrapper">
 		
