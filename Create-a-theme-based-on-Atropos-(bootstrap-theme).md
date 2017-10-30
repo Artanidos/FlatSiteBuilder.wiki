@@ -19,7 +19,7 @@ Now we open the default.html and look for the following part.
 		<div id="wrapper"> 
 		...
 		</div>
-	<!-- /WRAPPER -->
+	<!-- /WRAPPER -->  
 We delete all the html code in between these tags.
 
 We are changing this part to  
@@ -29,7 +29,7 @@ We are changing this part to
 	{{ content }}
 	
 	</div>
-	<!-- /WRAPPER -->
+	<!-- /WRAPPER -->  
 That means we are replacing the whole content with the variable {{ content }}.
 This var will be filled with the html created by the FlatSiteBuilder in the generation process.
 
