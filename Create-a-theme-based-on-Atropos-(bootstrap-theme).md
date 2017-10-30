@@ -15,21 +15,21 @@ Also the folder "assets" will be created under .../themes/atropos.
 We then copy all files and folders from the assets folder of the theme sources to this assets folder.
 
 Now we open the default.html and look for the following part.  
-`	<!-- WRAPPER -->
-		<div id="wrapper">
-		...
-		</div>
-	<!-- /WRAPPER -->`  
+`	<!-- WRAPPER -->`
+		`<div id="wrapper"> `
+		`...`
+		`</div>`
+	`<!-- /WRAPPER -->`
 We delete all the html code in between these tags.
 
 We are changing this part to  
-`	<!-- WRAPPER -->
-	<div id="wrapper">
+`	<!-- WRAPPER -->`
+	`<div id="wrapper">`
 		
-	{{ content }}
+	`{{ content }}`
 	
-	</div>
-	<!-- /WRAPPER -->`
+	`</div>`
+	`<!-- /WRAPPER -->`
 That means we are replacing the whole content with the variable {{ content }}.
 This var will be filled with the html created by the FlatSiteBuilder in the generation process.
 
