@@ -15,21 +15,19 @@ Also the folder "assets" will be created under .../themes/atropos.
 We then copy all files and folders from the assets folder of the theme sources to this assets folder.
 
 Now we open the default.html and look for the following part.  
-	<!-- WRAPPER -->
-		<div id="wrapper"> 
-		...
-		</div>
-	<!-- /WRAPPER -->  
+`    <!-- WRAPPER -->`  
+      `<div id="wrapper">`  
+      `...`  
+      `</div>`  
+    `<!-- /WRAPPER -->`  
 We delete all the html code in between these tags.
 
 We are changing this part to  
-	<!-- WRAPPER -->
-	<div id="wrapper">
-		
-	{{ content }}
-	
-	</div>
-	<!-- /WRAPPER -->  
+	`<!-- WRAPPER -->`  
+	`<div id="wrapper">`  
+	`{{ content }}`  
+	`</div>`  
+	`<!-- /WRAPPER -->`  
 That means we are replacing the whole content with the variable {{ content }}.
 This var will be filled with the html created by the FlatSiteBuilder in the generation process.
 
@@ -51,7 +49,7 @@ The rest of the code is up to you...if you want to keep part or if you want to d
 
 Now you have got a working theme which you are able to test right now.
 
-## Next steps...
+## Clean Up
 If you want to clean up your theme files you can do the following.
 Just copy parts of the html and put them into separate html files which you store in the includes folder.
 My default.html looks like this after cleaning up.
