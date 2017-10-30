@@ -1,4 +1,3 @@
-# Creating a theme for the FlatSiteBuilder
 As base we have got the Atropos theme which you can buy here:
 https://wrapbootstrap.com/user/stepofweb  
 This wiki is an addition the this video: https://youtu.be/azD13Ie88aY
