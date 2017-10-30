@@ -111,12 +111,12 @@ Here is a sample for the menu part which is a bit tricky if you try to create it
 	<!-- Top Nav end -->
 
 Here we have got some Django like syntax.
-Like ...
+Like ...  
 	{% for item in site.menus[page.menu] %}
 		<a {{ item.attributes }} href="{{ item.url }}">
 	{% endfor %}
 
-The page.menu is stored in the <page>.xml source file which you will find under ~/FlatSiteBuilder/sources/<projectname>/pages/<page>.html
+The page.menu is stored in the <page>.xml source file which you will find under ~/FlatSiteBuilder/sources/<projectname>/pages/<page>.html  
 	<Content title="AnimationMaker" menu="default" ...
 
 The site.menus is a has table where all menus for this site are listet.
